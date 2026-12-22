@@ -74,9 +74,9 @@ The following table lists the parameters for this deployment.
 | availability_zone      | us-east-2a                        | The AWS availability zone for deployment.                                                                                                                |
 | aws_mdw_machine_type   | c5.2xlarge                        | The machine type used for deploying the KAI-IB controller.                                                                                               |
 | aws_agent_machine_type    | c5.2xlarge                        | The machine type used for deploying the KAI-IB agent.                                                                                                    |
-| mdw_version   | keysight-kai-ib-controller-26-0-0 | The KAI-IB controller image version.                                                                                                                     |
-| agent_version       | keysight-kai-ib-agent-26-0-0      | The KAI-IB agent image version.                                                                                                                          |
-| kai_ib_release   | 26.0.0                            | The version of the KAI-IB release.                                                                                                                       |
+| mdw_version   | keysight-kai-ib-controller-27-0-0 | The KAI-IB controller image version.                                                                                                                     |
+| agent_version       | keysight-kai-ib-agent-27-0-0      | The KAI-IB agent image version.                                                                                                                          |
+| kai_ib_release   | 27.0.0                            | The version of the KAI-IB release.                                                                                                                       |
 
 ## Destruction
 

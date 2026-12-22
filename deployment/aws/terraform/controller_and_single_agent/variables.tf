@@ -60,7 +60,7 @@ variable "aws_agent_machine_type" {
 
 variable "mdw_version" {
   type        = string
-  default     = "keysight-kai-ib-controller-26-0-0"
+  default     = "keysight-kai-ib-controller-27-0-0"
   description = "Version for the kai-ib controller"
 }
 
@@ -78,12 +78,12 @@ variable "controller_password" {
 
 variable "agent_version" {
   type        = string
-  default     = "keysight-kai-ib-agent-26-0-0"
+  default     = "keysight-kai-ib-agent-27-0-0"
   description = "Version for the kai-ib agent"
 }
 
 variable "kai_ib_release" {
   type        = string
-  default     = "26.0.0"
+  default     = "27.0.0"
   description = "The version of the kai-ib release"
 }
