@@ -1,5 +1,7 @@
 # Terraform deployments
 
+## Deployment using AWS Marketplace images is currently failing. The AWS Support team is investigating the issue.
+
 # Introduction
 
 This is the Terraform approach for KAI-IB Application and KAI-IB Agents in different cloud providers.

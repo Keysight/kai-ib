@@ -1,5 +1,7 @@
 # About KAI-IB AWS CloudFormation Templates
 
+## Deployment using AWS Marketplace images is currently failing. The AWS Support team is investigating the issue.
+
 ## Introduction
 
 Welcome to the repository for Keysight KAI-IB CloudFormation templates for deploying KAI-IB with Amazon Web Services.
