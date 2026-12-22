@@ -16,7 +16,7 @@ Control subnet should reside behind NAT gateway, if Agents need to reach outside
 
 ## Step 2: Subscribe to the AMIs Used by the Manual Deployment
 This manual deployment uses publicly Marketplace available Keysight KAI-IB Controller and Agent AMIs.
-The following AMIs are available for KAI-IB 26.0.0 release.
+The following AMIs are available for KAI-IB 27.0.0 release.
 
 -	**"Keysight AI Inference Builder Controller"**
 
